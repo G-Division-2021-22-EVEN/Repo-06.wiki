@@ -1,7 +1,7 @@
 |Question	                |                           Answers           |          Objective	  |      Function       |         Constraint|
 |---|---|---|---|---|
-How many petals are required	        |          Anywhere between 3 to 8. 	  |	                   |                     |                   |
-Single or multi colored flowers?	   |         Single colored flower.	| 	                   |                    |                     | 	
+How many petals are required	        |          Anywhere between 3 to 8. 	  |	      -             |          -           |           Yes      |
+Single or multi colored flowers?	   |         Single colored flower.	| 	         -          |         -          |            Yes       | 	
 Model should be Manual or Automatic?        |         Manual/semiautomatic      |                          |                     |                      |
 Maximum size of the flower?	 	 	|          3 to 5 cm            |                           |                   |                    |
 Customized flower?	 	  |           Normal looking flowers, with lights.|                         |                 |                       |     
