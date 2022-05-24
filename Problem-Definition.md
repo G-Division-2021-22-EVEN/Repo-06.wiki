@@ -2,15 +2,15 @@
 |---|---|---|---|---|
 How many petals are required	        |          Anywhere between 3 to 8. 	  |	      -             |          -           |           Yes      |
 Single or multi colored flowers?	   |         Single colored flower.	| 	         -          |         -          |            Yes       | 	
-Model should be Manual or Automatic?        |         Manual/semiautomatic      |                          |                     |                      |
-Maximum size of the flower?	 	 	|          3 to 5 cm            |                           |                   |                    |
-Customized flower?	 	  |           Normal looking flowers, with lights.|                         |                 |                       |     
-Shape of the leaves and petals?    |                    Oval or similar         |                           |                    |                     |
-Flower should aquatic/terrestrial?  |	                 Terrestrial            |                          |                    |                       |
-Blooming of flower should produce music?  |           Blooming with music	 |                         |                    |                      |
-Duration of Blooming?	 	 	   |     Manual with On and Off switch   |                         |                   |                      |
-Battery Powered/Power Supply?	  	 |	 	     Both               |                           |                    |                     |
-What should be the motion of flower?	|	     Rotational or similar       |                         |                    |                      |  
+Model should be Manual or Automatic?        |         Manual/semiautomatic      |            -              |           Yes          |       -          |
+Maximum size of the flower?	 	 	|          3 to 5 cm            |             -           |         -          |          Yes          |
+Customized flower?	 	  |           Normal looking flowers, with lights.|            Yes          |     -            |         -              |     
+Shape of the leaves and petals?    |                    Oval or similar         |           -            |             -       |       Yes            |
+Flower should aquatic/terrestrial?  |	                 Terrestrial            |            Yes         |           -         |          -             |
+Blooming of flower should produce music?  |           Blooming with music	 |              -        |           Yes         |         -         |
+Duration of Blooming?	 	 	   |     Manual with On and Off switch   |            Yes        |           -        |        -            |
+Battery Powered/Power Supply?	  	 |	 	     Both               |             Yes          |          -          |           -        |
+What should be the motion of flower?	|	     Rotational or similar       |               -        |      Yes              |      -            |  
 
 **Problem Definition**
 
