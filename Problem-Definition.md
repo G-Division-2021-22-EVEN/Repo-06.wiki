@@ -2,7 +2,7 @@
 |---|---|---|---|---|
 How many petals are required	        |          Anywhere between 3 to 8. 	  |	      -             |          -           |           Yes      |
 Single or multi colored flowers?	   |         Single colored flower.	| 	         -          |         -          |            Yes       | 	
-Model should be Manual or Automatic?        |         Manual/semiautomatic      |            -              |           Yes          |       -          |
+Model should be Manual or Automatic?        |         Manual/semiautomatic      |             yes            |          -        |       -          |
 Maximum size of the flower?	 	 	|          3 to 5 cm            |             -           |         -          |          Yes          |
 Customized flower?	 	  |           Normal looking flowers, with lights.|            Yes          |     -            |         -              |     
 Shape of the leaves and petals?    |                    Oval or similar         |           -            |             -       |       Yes            |
